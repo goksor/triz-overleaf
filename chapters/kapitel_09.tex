@@ -1,0 +1,181 @@
+\chapter{Funktioner, resurser och värde}
+\label{k09}
+
+En ny apparat, ett nytt dokument eller en extra genomgång är lätt att beskriva. Det är svårare att säga vilken verkan som behövs och varför den uteblir. Just därför är funktionsanalys och resursanalys användbara tillsammans. Den ena preciserar vad som ska ske. Den andra undersöker vad som kan göra det möjligt.
+
+I skolans och forskningens vardag finns verkliga brister. Ibland behöver pengar, kompetens eller utrustning tillföras. Resursperspektivet innebär att samtidigt undersöka vad som redan finns och under vilka villkor det kan användas. Sökningen behöver styras av nödvändiga funktioner; en osorterad förteckning över allt i omgivningen blir annars svår att använda. \hyperref[ref-gadd2011]{Gadd (2011, s. 196–200)}.
+
+\section{Från värde till komponent}
+
+Anta att en forskargrupp säger: ”Vi behöver en starkare ljuskälla.” Förslaget blir lätt utgångspunkt för upphandling och teknisk jämförelse. Men innan gruppen bestämmer sig behöver fyra nivåer skiljas åt.
+
+
+\begingroup\small
+\setlength{\tabcolsep}{4pt}
+\begin{longtable}{>{\raggedright\arraybackslash}p{0.293\textwidth}>{\raggedright\arraybackslash}p{0.293\textwidth}>{\raggedright\arraybackslash}p{0.293\textwidth}}
+\toprule
+Nivå & Fråga & Mätfallet \\
+\midrule\endhead
+Värde & Vad gör resultatet betydelsefullt? & Underlag för en vetenskapligt motiverad jämförelse. \\
+Funktion & Vilken verkan behövs? & Göra skillnaden mellan relevanta provtillstånd urskiljbar. \\
+Mekanism & Genom vilket samband kan verkan uppstå? & Exempelvis optisk växelverkan och detektion med kontrollerad bakgrund. \\
+Komponent & Vilka konkreta delar utför detta? & Ljuskälla, provhållare, optik, detektor och bearbetning. \\
+\bottomrule
+\end{longtable}
+\endgroup
+
+
+\hyperref[fig-B17]{Figur~\ref*{fig-B17}} visar hur frågan ändras när analysen rör sig mellan värde, funktion, mekanism och komponent.
+
+\begin{figure}[htbp]\centering
+\includegraphics[width=\linewidth,height=.76\textheight,keepaspectratio]{images/B17.pdf}
+\caption[Värde, funktion, mekanism och komponent]{Fyra beskrivningsnivåer hjälper oss att skilja behov från en bestämd konstruktion.}\label{fig-B17}
+\end{figure}
+Tabellen är bokens modelleringshjälp. Den frigör inte forskaren från ämneskunskap. Att skriva ”urskilja tillstånd” säger ännu inget om vilken signal som är specifik för tillståndet. Men formuleringen visar varför en starkare ljuskälla bara är ett av flera möjliga ingrepp.
+
+I undervisning kan komponenten vara ett arbetsblad. Funktionen kan vara att eleven jämför två tolkningar av en mätning innan en slutsats skrivs. Värdet kan vara att eleven utvecklar ett mer underbyggt naturvetenskapligt resonemang. Då går det att byta arbetsbladet mot en annan arbetsform och samtidigt fråga om lärandet verkligen får bättre förutsättningar.
+
+\section{Beskriv en verkan på något}
+
+En funktion formuleras här som en verkan på ett objekt: något förändrar eller upprätthåller en egenskap hos något annat. I en konkret funktionskarta skriver vi gärna subjekt, verb och objekt. ”Ljuskällan belyser provet” är mer användbart än en pil märkt ”koppling”. ”Provet värmer hållaren” anger en möjlig verkan som kan undersökas.
+
+Ordet funktion används olika i TRIZ-litteraturen. En viktig skillnad är den mellan önskat utfall och det som utförs för att ge utfallet. I vår konvention kan en målfunktion formuleras utan bestämd konstruktion. När den faktiska mätkedjan kartläggs måste däremot verkan knytas till identifierade delar. \hyperref[ref-gadd2011]{Gadd (2011, s. 311–317)}.
+
+Välj också analysens detaljnivå. ”Instrumentet mäter provet” är för grovt om problemet gäller att ljusabsorption förändrar temperaturen. ”Foton ett påverkar molekyl två” blir för detaljerat för en första genomgång av mätkedjan. En rimlig modell ska göra det möjligt att lokalisera den verkan som behöver ändras.
+
+\section{En egen funktionskarta över mätkedjan}
+
+I vårt konstruerade fall ger följande relationer en första karta. De är antaganden om en möjlig mätkedja, inte resultat från ett experiment.
+
+
+\begingroup\small
+\setlength{\tabcolsep}{4pt}
+\begin{longtable}{>{\raggedright\arraybackslash}p{0.220\textwidth}>{\raggedright\arraybackslash}p{0.220\textwidth}>{\raggedright\arraybackslash}p{0.220\textwidth}>{\raggedright\arraybackslash}p{0.220\textwidth}}
+\toprule
+Bärare & Verkan & Objekt & Bedömning att undersöka \\
+\midrule\endhead
+Ljuskälla & Belyser & Prov & Nödvändig för den valda optiska metoden. \\
+Prov & Avger eller förändrar & Ljus som når insamlingen & Bär information om det undersökta tillståndet. \\
+Insamlingsoptik & Leder & Signalljus till detektorn & Kan vara otillräcklig eller ge förluster. \\
+Detektor & Omvandlar & Infallande ljus till registrerad signal & Känslighet, brus och mättnad behöver kontrolleras. \\
+Ljuskälla & Tillför energi genom absorberat ljus till & Prov & Kan orsaka oacceptabel uppvärmning. \\
+Provhållare och omgivning & Utbyter värme med & Prov & Kan bidra till återhämtning eller skapa störning. \\
+\bottomrule
+\end{longtable}
+\endgroup
+
+
+\begin{figure}[htbp]
+\centering
+\begin{tikzpicture}[>=stealth,every node/.style={font=\small,align=center},part/.style={draw,text width=2.7cm,minimum height=0.9cm,inner sep=6pt}]
+\node[part] (source) at (-4.5,0) {Ljuskälla};
+\node[part] (sample) at (0,0) {Prov};
+\node[part] (optics) at (4.5,0) {Insamlingsoptik};
+\node[part] (detector) at (4.5,-2.4) {Detektor};
+\node[part] (signal) at (0,-2.4) {Registrerad signal};
+\node[part] (holder) at (-4.5,-2.4) {Provhållare och omgivning};
+\draw[->,thick] (source) -- node[above] {belyser} (sample);
+\draw[->,thick] (sample) -- node[above,yshift=0.6cm,text width=2.3cm] {avger eller förändrar ljus} (optics);
+\draw[->,thick] (optics) -- node[right,text width=1.8cm] {leder signalljus} (detector);
+\draw[->,thick] (detector) -- node[above,yshift=0.6cm,text width=2.3cm] {omvandlar ljus} (signal);
+\draw[<->] (holder.north east) -- node[below,sloped] {värmeutbyte} (sample.south west);
+\draw[->,thick,dashed] (source.north) .. controls (-4.5,2.2) and (0,2.2) .. node[above,pos=0.5,text width=4cm] {absorberad energi\\kan värma provet} (sample.north);
+\node[align=left,text width=12.3cm,font=\footnotesize] at (0,-3.9) {Heldragen pil: modellerad informationsväg eller värmeutbyte. Streckad pil: möjlig skadlig verkan i relation till det valda provkravet. Varje samband behöver undersökas.};
+\end{tikzpicture}
+\caption[Mätfallets funktionskarta]{Funktionskarta över det konstruerade mätfallet. Kartan skiljer önskad informationsväg från möjlig uppvärmning. Den är en kvalitativ modell av antagna samband, inte en uppmätt energibalans.}
+\label{fig-funktionskarta}
+\end{figure}
+Figuren visar dessa verkningar och markerar den önskade informationsvägen respektive den möjliga skadliga uppvärmningen. Linjetyper används så att betydelsen kan läsas även i svartvitt. Begreppet skadlig avser här verkan i relation till forskningskravet. Värme är inte i sig dålig; den blir ett problem om den förändrar det relevanta provtillståndet mer än vad studien tillåter.
+
+Kartan öppnar tre olika frågor. Kan mer av befintligt signalljus nå detektorn? Kan detektorn skilja signal från bakgrund bättre? Kan energitillförseln minskas eller fördelas annorlunda utan att informationen förloras? Att alla tre frågorna blir synliga hindrar gruppen från att bara förstärka den första länken.
+
+\section{Två modeller av samma mätkedja}
+
+En enda karta verkar lätt komplett när pilarna sitter snyggt på plats. Samtidigt visar forskningsöversikter om funktionsanalys att representationer och begrepp skiljer sig markant mellan olika ingenjörstraditioner, och en jämförelse mellan funktionsanalys och kausala återkopplingsdiagram visar att de två notationsformerna fångar olika relationer i samma problem (\hyperref[ref-delima2026]{de Lima m.fl., 2026}; \hyperref[ref-delgado2018]{Delgado-Maciel m.fl., 2018}). Modellerna är inte utbytbara. En översikt över funktionsanalys eller ett enskilt metodfall bevisar inte heller att en viss notation generellt ger bättre lösningar; poängen är att göra synligt vilken information som bevaras och vilken som tappas i respektive modell.
+
+Jämför därför två faktiskt ritade versioner av samma mätkedja på olika detaljnivå, där den första lokaliserar fysiska komponenter och verkningar medan den andra betonar variabler och bedömningsutfall i linje med en formell åtskillnad mellan kontrollerbar åtgärdsparameter och bedömningsparametrar (\hyperref[ref-rousselot2012]{Rousselot m.fl., 2012}).
+
+
+\begingroup\small
+\setlength{\tabcolsep}{4pt}
+\begin{longtable}{>{\raggedright\arraybackslash}p{0.293\textwidth}>{\raggedright\arraybackslash}p{0.293\textwidth}>{\raggedright\arraybackslash}p{0.293\textwidth}}
+\toprule
+Modell & Vad som syns tydligt & Vad som tappas eller måste tillföras \\
+\midrule\endhead
+Modell A: komponentinriktad funktionskarta (ljuskälla, prov, hållare, optik, detektor) & Var energi absorberas, vilka fysiska delar som utbyter ljus eller värme och var en optisk förlust uppstår. & Tidsförlopp, tröskelvärden och vilket mätutfall som avgör om provet är oförändrat. \\
+Modell B: variabel- och återkopplingsmodell (åtgärdsvariabel: belysningseffekt; bedömningsvariabler: informationskvalitet och temperatur) & Hur en höjd åtgärdsvariabel kopplar till två konkurrerande bedömningsvariabler och var en fördröjd temperaturdrift kan uppstå. & Vilken fysisk del eller gränsyta som bär värmeutbytet och var i rummet en omkonstruktion kan göras. \\
+\bottomrule
+\end{longtable}
+\endgroup
+
+
+Ställ en riktad granskningsfråga innan nästa steg väljs: \emph{Vilken karta hjälper oss att lokalisera absorberad energi, och vilken hjälper oss att välja ett mätbart utfall?} Märk dessutom varje pil eller samband med sin kunskapsstatus — \textbf{observerad} (uppmätt i aktuell uppställning), \textbf{ämnesmässigt underbyggd} (stödd av känd fysik eller metodlitteratur för jämförbara villkor) respektive \textbf{antagen} (arbetsantagande som kräver kontroll). Håll åtgärdsvariabeln \emph{belysningseffekt} tydligt åtskild från bedömningsvariablerna \emph{informationskvalitet} och \emph{temperatur}, så att ett ingrepp inte förväxlas med det resultat det ska utvärderas mot.
+
+Uppgiften får olika tyngdpunkt i bokens tre roller. Lärarstudenten granskar vilken representation som gör det centrala ämnessambandet begripligt utan att överlasta eleven med symboler. Den unga forskaren granskar modellens fysikaliska antaganden och vilka mätstorheter som krävs för att belägga sambanden. Den nya forskningsledaren granskar vilket beslutsunderlag som fortfarande saknas — till exempel karakterisering av bakgrund eller mätning av temperaturdrift — innan gruppen lägger tid och medel på en ny komponent.
+
+\section{Bedöm funktionernas kvalitet}
+
+Skilj mellan önskad och oönskad verkan. Skilj sedan mellan tillräcklig, otillräcklig och överdriven nivå. För svag belysning kan ge otillräcklig information. För stark belysning kan ge både mer information och skada. En funktion kan också saknas helt, exempelvis registrering av temperatur under det relevanta tidsfönstret.
+
+Orden behöver knytas till krav. Otillräcklig för vilken jämförelse? Skadlig vid vilken exponering? Saknad därför att funktionen verkligen behövs, eller därför att gruppen är van vid att den finns? Märk okända samband och ange hur de ska undersökas. En pil som ritats med säker hand är fortfarande ett antagande om den saknar underlag.
+
+För en lärare kan motsvarande karta gälla hur instruktion, materialtest, elevsamtal och individuell förklaring hänger samman. Den är då en verksamhetsmodell. En elevs förståelse orsakas inte på samma enkla sätt som en detektors elektriska signal. Elever tolkar, väljer och handlar. Läraren behöver därför komplettera kartan med samtal och underlag om vad eleverna faktiskt uppfattar och lär.
+
+\section{Resurser finns i egenskaper och relationer}
+
+En resurs kan vara en substans, ett energiflöde, en yta, ett tidsfönster eller information. Även en egenskap hos en del kan vara en resurs. Det avgörande är om den kan bidra till den nödvändiga verkan på godtagbara villkor.
+
+Pröva en möjlig resurs genom de tre leden i \hyperref[fig-B18]{figur~\ref*{fig-B18}} innan den räknas som användbar.
+
+\begin{figure}[htbp]\centering
+\includegraphics[width=\linewidth,height=.76\textheight,keepaspectratio]{images/B18.pdf}
+\caption[Från möjlig resurs till användbar resurs]{En resurs blir användbar först när dess egenskaper och användningsvillkor passar den nödvändiga funktionen.}\label{fig-B18}
+\end{figure}
+I mätfallet kan en redan existerande mörkperiod vara en tidsresurs, men bara om provets återhämtning och den önskade tidsupplösningen gör perioden användbar. En reflekterande yta kan vara en optisk resurs, men den kan också tillföra bakgrund. Ett temperaturberoende i en annan signal kan ge information om uppvärmningen, men måste kalibreras och hållas isär från det fenomen som undersöks.
+
+Gör därför inventeringen i två led. Identifiera först möjliga resurser. Bedöm därefter åtkomst, kapacitet, tidsläge, förändringsbarhet och konsekvenser av användning. Att en resurs finns i laboratoriet betyder inte att den är tillgänglig för ditt försök. Den kan vara bokad, olämplig för provet eller beroende av en kompetens som gruppen ännu saknar.
+
+
+\begingroup\small
+\setlength{\tabcolsep}{4pt}
+\begin{longtable}{>{\raggedright\arraybackslash}p{0.440\textwidth}>{\raggedright\arraybackslash}p{0.440\textwidth}}
+\toprule
+Möjlig resurs & Fråga före användning \\
+\midrule\endhead
+Befintlig optik & Kan den öka insamlingen utan att ändra vad som mäts? \\
+Ledig instrumenttid & Finns tid även för kontroller, kalibrering och analys? \\
+Tidigare rådata & Är villkoren och metoden tillräckligt dokumenterade för jämförelsen? \\
+Provhållarens material & Hur påverkar det värmeflöde, bakgrund och provets tillstånd? \\
+En kollegas erfarenhet & Har personen möjlighet och mandat att bidra inom arbetstiden? \\
+\bottomrule
+\end{longtable}
+\endgroup
+
+
+Resursanalys kan därmed också visa att en tillgång behöver tillföras. Om ingen befintlig detektor klarar de nödvändiga kraven ska gruppen kunna argumentera för en ny. Analysen har då gjort anskaffningen bättre motiverad.
+
+\section{Tid, information och mänskligt arbete}
+
+I undervisning är tidens placering ofta lika viktig som antalet minuter. En kontrollfråga före laborationen kan upptäcka ett missförstånd innan provet har förstörts. En kamratdiskussion efter mätningen kan ge fler tolkningar att pröva. Ingen av aktiviteterna är gratis: de tar tid från något annat och behöver planeras i relation till ämnesinnehållet.
+
+Tidigare elevsvar kan ge information om vanliga tolkningar. Använd dem med hänsyn till sammanhang och personer. Ett felaktigt svar är ett spår att undersöka, inte ett säkert bevis på vad eleven tänkte. Om samma fel återkommer kan problemet finnas i representationen, instruktionen, förkunskaperna eller uppgiftens språk.
+
+Motsvarande gäller avvikelser i forskning. En ovanlig mätkurva kan avslöja en störning eller ett intressant fenomen. Den blir en informationsresurs först när ursprung och villkor går att följa. TRIZ uppmuntrar uppmärksamhet på det oväntade; forskningsmetodiken avgör hur tolkningarna ska jämföras.
+
+Människors tid och kunnande behöver alltid behandlas med ansvar. Att kalla elevsamarbete en resurs innebär inte att vissa elever ska bära undervisningen åt andra. Att använda doktoranders erfarenhet innebär inte att obetalt extrarbete blir en hållbar lösning. Fråga vem som får möjlighet att lära, vem som bär arbetet och vem som har rätt att säga nej.
+
+\section{Från inventering till ett motiverat alternativ}
+
+Välj en enda otillräcklig eller skadlig verkan från kartan. Koppla den till ett krav och därefter till två möjliga resurser. För mätfallet kan problemet vara att för lite användbart ljus når detektorn. Ett alternativ är bättre insamling med befintlig optik. Ett annat är minskad bakgrund genom en förändring av omgivande ytor. Alternativen har olika mekanismer och behöver olika kontroller.
+
+Formulera nästa steg som en undersökning: vilken förändring förväntas, varför och vilket underlag skulle visa att mekanismen inte fungerar? Då har resurslistan blivit ett arbetsredskap. Om ingen resurs passar behöver problemet omformuleras eller ett annat verktyg väljas.
+
+Arbetssättet anknyter till effectuation i kapitel 3 genom uppmärksamheten på tillgängliga medel. Skillnaden är att resursanalysen här knyts till en avgränsad funktion och dess krav. Finansieringsfrågorna i kapitel 16 hjälper dig senare att bedöma vad ett alternativ faktiskt kräver över tid.
+
+\section{Övning och respons}
+
+Välj ett återkommande moment från en lektion eller ett forskningsarbete. Beskriv först värdet, funktionen, mekanismen och den konkreta formen. Rita sedan en karta med högst åtta delar. Sätt verb på pilarna och märk den relation vars kvalitet är mest osäker.
+
+Gör en resursinventering som omfattar material eller utrustning, tid, information och mänskligt kunnande. Välj två resurser och beskriv ett villkor som kan göra var och en oanvändbar. Föreslå därefter två förändringar som angriper samma funktion på olika sätt.
+
+Responsgivaren ska kontrollera om en önskad verkan har förväxlats med en viss komponent, om kostnader har flyttats till någon annan och om prövningen kan skilja alternativen åt. Om analysen kräver en motsatt egenskap hos samma del, eller om en förbättring skapar en tydlig försämring, har du ett lämpligt underlag för nästa kapitels motsägelsearbete.\footnote{Källunderlag och vidare läsning: \hyperref[ref-petrov2019]{Vladimir Petrov (2019)}; \hyperref[ref-sheu2020]{Sheu med flera (2020)}; \hyperref[ref-delima2026]{de Lima m.fl. (2026)}; \hyperref[ref-rousselot2012]{Rousselot m.fl. (2012)}; \hyperref[ref-delgado2018]{Delgado-Maciel m.fl. (2018)}.}

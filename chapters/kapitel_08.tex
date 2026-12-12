@@ -1,0 +1,97 @@
+\chapter{System och önskat resultat}
+\label{k08}
+
+När ett problem återkommer ligger det nära till hands att förbättra den del som syns tydligast. Forskaren byter ljuskälla. Forskningsledaren ändrar mötesformen. Läraren skriver om instruktionen. Ibland träffar förändringen rätt. Ibland finns det avgörande sambandet före, efter eller runt den del som har fått all uppmärksamhet.
+
+Systemtänkande börjar med att välja vad som ska analyseras och samtidigt kunna granska valet. Ett system är här en avgränsad helhet av delar och relationer som är relevanta för en bestämd fråga. Gränsen finns i vår modell; den måste motiveras utifrån den verkliga situationen. I TRIZ ger systemoperatorn, ofta kallad niofältaren eller nine windows, stöd för att förflytta blicken mellan nivåer och tidpunkter. Modellen kan användas både för att förstå sammanhang och för att söka alternativa åtgärder. \hyperref[ref-gadd2011]{Gadd (2011, s. 69–77)}.
+
+\section{Gränsen bestämmer vilka alternativ som syns}
+
+Återvänd till mätfallet från kapitel 7. Om systemet definieras som ljuskällan kan gruppen jämföra effekter, våglängder och styrning. Om systemet definieras som hela mätkedjan kommer prov, optik, detektor och bearbetning med. Om gränsen vidgas ytterligare ingår provberedning, kalibreringsrutiner och det vetenskapliga beslut mätningen ska stödja.
+
+De tre gränserna i \hyperref[fig-B15]{figur~\ref*{fig-B15}} visar varför samma mätning kan öppna olika handlingsalternativ.
+
+\begin{figure}[htbp]\centering
+\includegraphics[width=\linewidth,height=.76\textheight,keepaspectratio]{images/B15.pdf}
+\caption[Tre systemgränser runt samma mätning]{Tre valda systemgränser i ett konstruerat mätfall. Gränsen styr vilka frågor och resurser som syns; den bredaste modellen är inte alltid bäst.}\label{fig-B15}
+\end{figure}
+Den bredaste modellen är inte alltid bäst. En karta över hela forskningsverksamheten kan bli så omfattande att den döljer en enkel reflex från en blank yta. Börja därför med en arbetsgräns och ange vad som har lämnats utanför. Vidga gränsen när en viktig verkan eller ett möjligt alternativ annars försvinner.
+
+Undersystem är delar inom den valda gränsen. Översystem är den större helhet där systemet ingår. Orden anger relationer i analysen. Samma instrument kan vara system i en teknisk undersökning och undersystem i en studie av laboratoriets arbetsflöde. Nivåerna är därmed inte en rangordning av vad som är viktigast.
+
+\section{Nio fält som öppnar frågor}
+
+Niofältaren korsar tre systemnivåer med tre tidsperspektiv. I mitten placeras det system och det moment som nu undersöks. Därefter ställs frågor om dess delar, omgivande helhet och förlopp. Det är användbart att först fylla rutorna med kända förhållanden och sedan markera frågor och möjliga förändringar separat. Annars kan en önskad framtid börja se ut som en redan etablerad utveckling.
+
+I mätfallet väljer vi själva mätförloppet som tidsskala. Före betyder före belysningen, under betyder medan information samlas in och efter betyder efter avslutad exponering. Systemet är mätkedjan kring provet. Översystemet är det försök vars slutsatser ska bygga på mätningen.
+
+\begin{figure}[htbp]
+\centering
+\begin{tikzpicture}[every node/.style={font=\small,align=left},cell/.style={draw,text width=3.8cm,minimum height=2.55cm,inner sep=5pt}]
+\node[align=center] at (0,1.8) {Före belysning};
+\node[align=center] at (4.3,1.8) {Under mätning};
+\node[align=center] at (8.6,1.8) {Efter exponering};
+\node[cell] at (0,0) {\textbf{Försök}\\Vilken skillnad behöver kunna urskiljas?};
+\node[cell] at (4.3,0) {\textbf{Försök}\\Motsvarar försöksvillkoren frågan?};
+\node[cell] at (8.6,0) {\textbf{Försök}\\Räcker data för jämförelsen?};
+\node[cell] at (0,-2.85) {\textbf{Mätkedja}\\Kalibrering och bakgrund.};
+\node[cell,line width=1pt] at (4.3,-2.85) {\textbf{Mätkedja}\\Signal och möjlig uppvärmning.};
+\node[cell] at (8.6,-2.85) {\textbf{Mätkedja}\\Rådata, inställningar och kontroller.};
+\node[cell] at (0,-5.7) {\textbf{Prov, optik och detektor}\\Utgångstillstånd och placering.};
+\node[cell] at (4.3,-5.7) {\textbf{Prov, optik och detektor}\\Absorption, insamling och detektorsvar.};
+\node[cell] at (8.6,-5.7) {\textbf{Prov, optik och detektor}\\Återhämtning och kvarstående förändring.};
+\end{tikzpicture}
+\caption[Nio fält för mätfallet]{Niofältsillustration av det konstruerade mätfallet. Den markerade mitten anger den valda arbetsgränsen. Rutorna innehåller analysfrågor och kontrollbehov, inga observerade resultat.}
+\label{fig-niofalt}
+\end{figure}
+Figuren beskriver vårt konstruerade fall och frågor som behöver utredas. Den visar inga mätresultat.
+
+En avgörande fråga syns nu efter exponeringen: återgår provet till sitt utgångstillstånd? Om återhämtning sker kan pauser mellan mätningar vara ett uppslag. Om exponeringen orsakar bestående förändring kan pauser vara otillräckliga. En annan fråga syns på översystemnivån: vilken informationskvalitet behövs för beslutet? Att maximera signalen kan vara ett felvalt mål om en lägre signal redan ger tillräckligt underlag med mindre påverkan.
+
+\section{Välj tidsskala efter frågan}
+
+Samma instrument kan också analyseras över flera år: tidigare arbetssätt, nuvarande mätkedja och möjliga framtida konstruktioner. Då ändras innehållet i alla nio rutor. Nivåerna bör fortfarande hänga samman. En ruta om en detektors mikrosekunder och en annan om finansiering om tio år kan vara relevanta, men deras koppling behöver förklaras.
+
+I undervisning kan en niofältare i stället följa ett arbetsområde före, under och efter en laboration. Undersystemet kan vara instruktioner, material och elevens delhandlingar. Systemet kan vara laborationspasset. Översystemet kan vara undervisningssekvensen och dess ämnesinnehåll. Ett problem under passet kanske kan förebyggas genom att elever får tolka en mätgraf tidigare eller bearbetas genom jämförelse av felkällor efteråt.
+
+Detta ger sökriktningar. Det visar inte att den som fyller rutorna har hittat alla orsaker eller alla möjliga lösningar. Låt därför en person med annan erfarenhet granska vad kartan utelämnar. För forskningsledaren kan det vara den som sköter instrumentet. För läraren kan det vara en elev eller kollega som ser ett annat hinder i arbetsgången.
+
+\section{Vad vill vi egentligen uppnå?}
+
+Ett systemperspektiv behöver en riktning. ”Vi behöver en ny detektor” anger en föreslagen konstruktion. ”Vi behöver kunna skilja två provtillstånd med angiven osäkerhet utan oacceptabel påverkan” anger ett önskat resultat. Skillnaden är avgörande eftersom det senare kan nås genom flera mätkedjor.
+
+Använd \hyperref[fig-B16]{figur~\ref*{fig-B16}} för att skilja ett godtagbart resultat från den idealbild som vidgar sökningen.
+
+\begin{figure}[htbp]\centering
+\includegraphics[width=\linewidth,height=.76\textheight,keepaspectratio]{images/B16.pdf}
+\caption[Nuläge, godtagbart resultat och ideal riktning]{En godtagbar förbättring behöver preciserade krav; en ideal målbild hjälper sökningen vidare.}\label{fig-B16}
+\end{figure}
+En ideal målbild, Ideal Outcome, vidgar bilden av önskade nyttor innan en viss lösning väljs. I en idealitetsgranskning skiljs nuvarande system, önskat godtagbart system och en ideal gränsbild åt. \hyperref[ref-gadd2011]{Gadd (2011, s. 177–179, 221–224)}. Det ger tre olika frågor att arbeta med: Vad händer nu? Vad måste en första användbar förbättring klara? Vilken belastning skulle vi helst slippa helt?
+
+I vårt fall kan nuläget vara att informationen är otillräcklig vid skonsam belysning. Det godtagbara resultatet är att en specificerad skillnad kan urskiljas inom tillåtna temperatur- och tidsgränser. Den ideala riktningen är att få den nödvändiga informationen utan att förändra provets relevanta tillstånd och utan onödiga tillägg i mätkedjan. De exakta gränserna måste bestämmas utifrån forskningsfrågan.
+
+\section{IFR som riktning i en bestämd konflikt}
+
+Idealt slutresultat, IFR, används mer precist i klassisk ARIZ än det breda önskade verksamhetsutfallet. Där formuleras hur konflikten ska undanröjas medan nödvändig verkan bevaras utan de angivna försämringarna. En idealisering kan vara att en tillgänglig del eller resurs utför den önskade verkan ”själv”. Den är ett medel att söka mekanismer och resurser, inte ett påstående om att kostnad eller fysik kan upphöra.
+
+Ett arbetsförslag för mätfallet är: mätkedjans tillgängliga resurser gör den nödvändiga informationen urskiljbar under det relevanta tidsfönstret, medan provets temperatur och undersökta tillstånd förblir inom fastställda gränser. Formuleringen är fortfarande en riktning. Den säger inte vilken fysisk mekanism som ska ge resultatet. Det är nästa analysuppgift.
+
+Försök undvika två vanliga genvägar. Den första är att kalla favoritlösningen ideal: ”den ideala pulserade ljuskällan”. Då har sökningen redan begränsats till en apparat. Den andra är att skriva ”perfekt information utan någon kostnad” och stanna där. Formuleringen måste leda till frågor om verkan, plats, tid och resurser för att hjälpa arbetet vidare.
+
+I en lärarsituation kan ett önskat utfall vara att varje elev får möjlighet att upptäcka en orimlig tolkning innan den används i en slutsats. Det kan öppna sökningen mot exempel, samtal och kontrollfrågor. Det ska inte formuleras som att läraren eller elevens arbete helst ska försvinna. Lärande, omsorg och ansvar är delar av verksamhetens syfte, inte automatiskt belastningar att eliminera.
+
+\section{Idealitet och dess fördelning}
+
+Idealitet riktar uppmärksamheten mot mer nytta med mindre kostnad och skada. I introduktioner skrivs detta ofta som en kvot mellan nyttor och summan av kostnader och skador. Kvoten fungerar här som tankestöd. Signalens användbarhet, arbetstid, temperaturpåverkan och rättvis resursfördelning har inte utan vidare samma enhet.
+
+En praktisk granskning börjar därför med separata mått. I mätfallet kan gruppen följa osäkerhet, temperaturförändring, tidsupplösning, förberedelsetid och förbrukning av prov. Ett förslag kan förbättra några av dessa och försämra andra. Krav som inte får underskridas ska anges innan alternativen jämförs. Därefter kan gruppen diskutera avvägningar öppet.
+
+Utvidga också granskningen till dem som bär arbetet. Ett automatiserat steg kan minska forskarens knapptryckningar men öka teknikerns underhåll. Ett nytt elevstöd kan minska frågor under lektionen men kräva omfattande förarbete. Om kostnaden bara flyttas utanför kartan har analysen blivit missvisande.
+
+\section{Övning: två kartor och ett omprövat mål}
+
+Välj en situation där en återkommande åtgärd inte har gett önskat resultat. Rita först en niofältare över ett konkret förlopp. Skriv vad du vet i varje ruta och märk antaganden med ett frågetecken. Rita därefter en andra karta med en längre tidsskala eller en annan systemgräns. Vilket alternativ blev synligt först i den andra kartan?
+
+Skriv tre meningar om resultatet: vad som sker nu, vad en godtagbar förbättring måste klara och vilken ideal riktning som hjälper dig att söka vidare. Kontrollera om du har smugit in en bestämd lösning i målformuleringen. Behåll den i så fall som ett alternativ vid sidan av målet.
+
+Låt en responsgivare granska en enda ruta på djupet. Vilket underlag stöder innehållet? Vilka delar av omgivningen har lämnats utanför? Vem skulle kunna upptäcka ett motexempel? En niofältare är användbar när den förändrar vilka frågor du ställer. Nästa kapitel preciserar vilka verkningar och resurser som kan göra förändringen möjlig.\footnote{Källunderlag och vidare läsning: \hyperref[ref-petrov2019]{Vladimir Petrov (2019)}.}

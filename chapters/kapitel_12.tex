@@ -1,0 +1,84 @@
+\chapter{Utveckling över tid}
+\label{k12}
+
+En lösning kan fungera i dag och samtidigt vara svår att bära när användningen förändras. Fler mätningar kan göra ett manuellt kontrollsteg till en flaskhals. Fler stöddokument kan göra en undervisningssekvens svårare att överblicka. Då behöver frågan vidgas från hur felet ska repareras till hur systemet kan utvecklas.
+
+TRIZ beskriver återkommande riktningar i tekniska systems utveckling. Dynamisering, segmentering och samordning är exempel på sådana riktningar. Benämningar och indelningar varierar mellan metodtraditioner. \hyperref[ref-gadd2011]{Gadd (2011, s. 245–250)}. Här använder vi utvecklingsmönstren för att skapa alternativ och scenarier. Vilken riktning som blir möjlig eller önskvärd måste undersökas i det enskilda fallet.
+
+\section{Historia, prognos och mål är olika utsagor}
+
+Börja med att skilja vad som har hänt från vad du tror ska hända och vad du vill åstadkomma. Att instrumenttiden per prov har ökat kan visas med körloggar. Att den kommer att fortsätta öka är en prognos. Att halvera den är ett mål. Utsagorna behöver olika underlag.
+
+\hyperref[fig-B25]{Figur~\ref*{fig-B25}} skiljer en beskriven historia från två osäkra framtidsscenarier.
+
+\begin{figure}[htbp]\centering
+\includegraphics[width=\linewidth,height=.76\textheight,keepaspectratio]{images/B25.pdf}
+\caption[Observerad utveckling och två osäkra framtider]{Ett historiskt förlopp kan följas av flera osäkra framtider. Här är även historiken konstruerad; inga data eller prognosvärden redovisas.}\label{fig-B25}
+\end{figure}
+Ett historiskt utvecklingsmönster ger en fråga att ställa till framtiden. Det bevisar inte att nästa förändring måste följa samma bana. Om ett instrument gått från manuell till automatisk styrning kan mer automation vara ett alternativ, men det kan också skapa svårupptäckta fel, underhållsberoenden eller svagare användarförståelse.
+
+För forskningsledaren innebär detta att teknikens möjligheter ska relateras till behov, kompetens och resurser. För läraren innebär det att undervisningens utveckling inte kan avläsas ur apparaternas utveckling. En mer avancerad sensor kan ge elever tillgång till nya fenomen men också dölja den mätprincip de behöver förstå.
+
+\section{Idealitet som utvecklingsfråga}
+
+En central riktning är mer nytta med mindre kostnad och skada. I mätfallet kan det innebära att få den nödvändiga informationen med mindre provpåverkan, kortare förberedelsetid eller färre förbrukade prov. Olika förbättringar kan konkurrera. Snabbare mätning kan exempelvis kräva mer komplicerad kalibrering.
+
+Formulera därför en kravbild och jämför hela användningen. Vem behöver installera, kontrollera och underhålla förändringen? Vad händer när en ny användare tar över? Finns fortfarande underlag för att förstå hur signalen skapades? Ett system som bara fungerar när dess utvecklare står bredvid är sårbart även om dess bästa mätning ser imponerande ut.
+
+I undervisning kan färre dokument minska belastning, men bara om eleverna fortfarande hittar förklaringar och stöd. Idealitetsfrågan ska hjälpa läraren att förena funktion och hållbarhet. Den ger inget argument för att ta bort nödvändigt stöd därför att det kräver arbete.
+
+\section{Dynamisering, segmentering och samordning}
+
+Dynamisering innebär att undersöka vilka delar som behöver kunna ändras mellan olika lägen. I mätfallet kan exponeringen anpassas till provets egenskaper. Först måste det finnas ett tillförlitligt sätt att avgöra när och hur den ska ändras. En reglerbar inställning utan relevant information kan öka variationen i stället för att minska problemet.
+
+Segmentering kan ge delarna olika egenskaper eller göra dem utbytbara. Gruppen kan utveckla en mätkedja där optik eller provhållare kan bytas utan att hela instrumentet byggs om. Gränssnitten behöver då definieras. Ett mekaniskt passande byte är inte automatiskt en vetenskapligt jämförbar mätning.
+
+Samordning riktar uppmärksamheten mot hur delarnas egenskaper och rytmer passar ihop. En snabb ljuskälla hjälper föga om detektorn eller dataregistreringen inte följer med. Ett försök kan begränsas av provets återhämtning snarare än instrumentets snabbaste komponent. Kartlägg därför hela förloppet innan en enskild del optimeras.
+
+Undervisning har motsvarande samordningsfrågor: kan eleverna använda instruktionen när materialet finns tillgängligt, och ger uppföljningen information om det lärande uppgiften skulle utveckla? Det är frågor till undervisningens organisation. De gör inte lärande till ett energiflöde med en teknisk reglerlag.
+
+\section{När en större helhet ger andra alternativ}
+
+Övergång till ett översystem kan innebära att funktioner samordnas mellan tidigare separata system. En forskargrupp kanske inte behöver ett eget specialinstrument om den nödvändiga mätningen kan genomföras i en gemensam infrastruktur. Då uppstår andra krav på bokning, provtransport, datakoppling och kompetens.
+
+Den lokala kostnaden kan minska medan beroendet av andra ökar. En viktig fråga blir hur fel och avbrott hanteras. Om en grupps kritiska försök blir omöjligt när en gemensam enhet stänger behöver det beroendet finnas med i beslutet.
+
+I skolan kan gemensam materialhantering mellan ämnen öppna bättre användning av utrustning. Men en lärare kan sakna mandat att ändra bokning eller ansvar. En systemanalys kan då ge ett underlag till rätt beslutsnivå. Den innebär inte att varje lokalt förbättringsprojekt bör växa till en organisationsreform.
+
+\section{Trimming: ta bort en del och behåll nödvändiga utfall}
+
+Trimming innebär att undersöka om en komponent kan tas bort medan de nödvändiga systemutfallen består. Analysen börjar i funktionskartan. Vilka nyttiga funktioner försvinner om delen tas bort? Kan objektet utföra funktionen självt, kan en annan del ta över eller blir funktionen obehövlig genom en ändrad konstruktion? Frågorna riktar resurssökningen mot det som behöver bära funktionen efter förändringen. \hyperref[ref-gadd2011]{Gadd (2011, s. 330–332)}.
+
+En pump kan till exempel ersättas av självfall från en högre behållare om den nödvändiga överföringen fortfarande fungerar. Då behöver höjdskillnad, flödesvariation, reglering och påfyllning ingå i prövningen. Jämför funktionsfördelningen i \hyperref[fig-B26]{figur~\ref*{fig-B26}}.
+
+\begin{figure}[htbp]\centering
+\includegraphics[width=\linewidth,height=.76\textheight,keepaspectratio]{images/B26.pdf}
+\caption[Pump eller självfall?]{En pump kan ersättas av självfall om höjd, flöde och påfyllning klarar kraven. Konstruerat exempel.}\label{fig-B26}
+\end{figure}
+I mätfallet kan gruppen fråga om ett separat korrigeringssteg behövs därför att en störning skapas tidigare. Om störningen kan förebyggas kan korrigeringsstegets funktion bli obehövlig. Detta är en annan väg än att låta någon annan utföra samma korrigering. Först måste det visas att förebyggandet verkligen fungerar och att korrekta data fortfarande kan skiljas från felaktiga.
+
+Ett annat konstruerat exempel gäller manuell avskrift av instrumentinställningar. Om värdena kan registreras direkt när körningen skapas kan avskriftssteget kanske tas bort. Funktionen att bevara spårbar information finns kvar. Den nya lösningen måste då hantera saknade värden, ändrade inställningar och fel i överföringen. En komponent har försvunnit, men behovet av kontroll har inte nödvändigtvis gjort det.
+
+Trimming är alltså mer krävande än att stryka en aktivitet. För varje borttagen del behövs ett argument om kvarvarande utfall och nya risker. I undervisning kan ett separat blad tas bort om innehållet finns tillgängligt på annat sätt. En lärares stöd kan däremot inte förklaras överflödigt genom att eleven får en checklista. Det måste undersökas vilka behov listan faktiskt möter och vilka som kvarstår.
+
+\section{Två framtidsvägar för mätkedjan}
+
+Anta att gruppen förväntar sig fler användare och större variation mellan prov. En möjlig väg är en mer reglerbar mätkedja med automatisk kontroll av exponering. En annan är ett enklare instrument med ett noggrant avgränsat användningsområde och tydliga manuella kontroller.
+
+Det första alternativet kan hantera variation men kräver validerad styrning och underhåll. Det andra kan vara lättare att förstå men begränsa vilka prov som kan undersökas. Inget av alternativen är framtiden i bestämd form. De är scenarier vars antaganden kan prövas.
+
+Skriv vad som behöver vara sant för varje väg. Vilken variation finns verkligen? Vilken kompetens kan gruppen upprätthålla? Hur ofta ändras forskningsfrågorna? Välj därefter en begränsad undersökning som kan påverka beslutet, exempelvis en granskning av hur nuvarande användare tolkar avvikande signaler eller ett försök med ett reglerbart delsteg.
+
+\section{En prognos behöver kunna få fel}
+
+Den som vill göra en prognos behöver ange vad som förutsägs, inom vilken tid och med vilken jämförelsegrund. ”Mätkedjan blir mer ideal” är för obestämt för att bedömas. Ett daterat påstående om en viss prestanda, kostnad eller användning kan däremot följas upp.
+
+TRIZ-baserade utvecklingsscenarier kan hjälpa grupper att identifiera tekniska möjligheter och patent som tidigare varit okända. Sådan användbarhet är värdefull men skiljer sig från visad generell prognosprecision. I en kursövning behöver du därför också söka ett möjligt motexempel och en gräns för scenariots giltighet.
+
+\section{Övning och respons}
+
+Välj en rutin eller konstruktion som förväntas möta förändrade behov. Beskriv ett dokumenterat förändringstryck och ett osäkert antagande. Utveckla två framtidsvägar med hjälp av olika utvecklingsfrågor. Granska därefter en möjlig trimming och ange vad som måste bestå om delen tas bort.
+
+Låt responsgivaren fråga om ditt scenario bygger på ett behov eller på en fascination för en viss teknik. Kontrollera också om kostnader flyttas till en annan person eller systemnivå. Ange en tidig signal som skulle få dig att byta väg.
+
+Koppla slutligen scenariot till det som behöver finansieras och stödjas. Metodverkstadens ökande användning kan göra en bättre introduktion värdefull, men också kräva kapacitet för frågor. Som i kapitel 6 behöver kö, återkoppling och kapacitet analyseras tillsammans. En utvecklingsriktning ersätter varken en efterfrågeprövning eller en genomförbar plan. Nästa kapitel för samman verktygen i en arbetsgång från analys till prövning.\footnote{Källunderlag och vidare läsning: \hyperref[ref-petrov2019]{Vladimir Petrov (2019)}.}

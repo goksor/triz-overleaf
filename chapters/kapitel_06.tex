@@ -1,0 +1,67 @@
+\chapter{Systemtänkande om återkoppling och förändring}
+\label{k06}
+
+En materialbank fungerar väl när få använder den. När fler kommer till kan köer växa, återställning bli svårare och mer av lärarens tid gå till att hantera undantag. Förändringen kan se ut som en serie enskilda misstag. Den kan också bero på hur efterfrågan, kapacitet och återkoppling samverkar.
+
+Systemtänkande riktar uppmärksamheten mot relationer och förlopp över tid. Meadows (1999) diskuterar olika ingångar till förändring, bland annat informationsflöden, regler, återkoppling och mål. Texten är en metodisk essä, inte ett bevis för att en viss punkt alltid ger störst effekt. Vi använder här egna enkla modeller för att undersöka tänkbara förlopp.
+
+TRIZ:s niofältsmodell i \hyperref[k08]{kapitel 8} hjälper till att byta nivå och tidsperspektiv. Den dynamiska analysen här gör en annan sak: den frågar hur förändring i en variabel påverkar andra och kan återverka på utgångsläget. En systemkarta med många delar är inte automatiskt en modell av återkoppling.
+
+\section{Mängder, flöden och fördröjningar}
+
+En mängd kan vara material som väntar på återställning, ärenden som väntar på support eller användare som ännu inte fått introduktion. Ett inflöde fyller på mängden; ett utflöde minskar den. Om fler delar lämnas tillbaka än vad som återställs växer väntan även om varje person arbetar lika noggrant som tidigare.
+
+En enkel räkneövning gör relationen tydlig. Anta, som konstruerat exempel, att tolv uppsättningar väntar, fem tillkommer per dag och fyra återställs. Efter en dag väntar tretton, efter två dagar fjorton, så länge samma villkor gäller. Beräkningen är en följd av antagandena. Den är ingen prognos för en verklig skola.
+
+Fördröjningen mellan ett problem och dess följd kan göra analysen svår. En uppskjuten introduktion kan ge få omedelbara klagomål men mer support senare. En ny rutin kan kräva mer tid vid införandet och mindre efter hand. Om uppföljningen avslutas för tidigt kan båda förloppen misstolkas.
+
+\section{Förstärkande och balanserande återkoppling}
+
+I en tänkt förstärkande slinga leder bättre tillgång till fler användare. Fler användare kan ge fler användbara erfarenheter, som förbättrar stödet och gör tjänsten mer attraktiv. Ordet förstärkande beskriver hur förändringen återverkar; det innebär inte att förloppet är önskvärt.
+
+En annan slinga kan begränsa utvecklingen. Fler användare ger fler supportärenden. Längre väntan på svar kan göra användningen svårare, vilket minskar fortsatt användning. Det är en möjlig balanserande relation. Teckna pilarna med tydligt namn på varje variabel och skriv varför du tror att sambandet gäller. En pil är ett antagande tills den har stöd.
+
+Slingorna i \hyperref[fig-B12]{figur~\ref*{fig-B12}} gör det möjligt att följa hur samma ökning av användningen kan förstärkas genom bättre stöd och bromsas genom väntan.
+
+\begin{figure}[htbp]\centering
+\includegraphics[width=\linewidth,height=.76\textheight,keepaspectratio]{images/B12.pdf}
+\caption[När spridning både främjas och bromsas]{Spridning kan förstärkas av bättre stöd och begränsas av växande väntan. Sambanden är modellantaganden.}\label{fig-B12}
+\end{figure}
+I materialverkstaden kan en osynlig rest av oåterställt material göra nästa lektion svårare. Den som då tar en egen reservuppsättning minskar det akuta problemet, men den gemensamma bristen blir mindre synlig. Projektgruppen behöver undersöka om reservlösningen försvagar den information som krävs för påfyllning. Det är en tänkbar mekanism, inte en beskrivning av hur alla arbetslag fungerar.
+
+\section{Metodverkstaden möter en kapacitetsgräns}
+
+Forskargruppen vill sprida sin metod. Anta att varje ny grupp behöver två introduktionstimmar och därefter återkommande stöd. Om spridningen planeras enbart som antal nedladdningar kan arbetet med frågor sakna bärare.
+
+Rita därför minst två möjliga förlopp. I det ena växer användningen snabbare än stödresurserna. I det andra begränsas införandet tills dokumentation och kompetens byggts upp. Jämför vad som händer med väntan, metodförståelse och utrymme för egen forskning. En hög införandetakt är inte ett självklart mål om den försämrar någon av dessa funktioner.
+
+Välj en tidig signal som kan följas. Det kan vara obesvarade frågor, återkommande fel av samma typ eller arbetstid för en introduktion. Signalen behöver tolkas tillsammans med andra underlag. Färre frågor kan betyda bättre stöd, men också att användare har slutat försöka.
+
+\section{Från karta till prövning}
+
+En karta gör ett orsakspåstående synligt. Den prövar det inte. Välj ett samband och fråga vilken observation som skulle tala för eller emot det. Om hypotesen är att otydlig version ger fler supportfrågor behöver frågornas innehåll följas, inte bara totalsumman.
+
+Pröva också en annan systemgräns. Den tid gruppen sparar kanske flyttas till en tekniker eller en användare. En lokal förbättring kan då vara rimlig men kräva en öppen överenskommelse om arbetsfördelning. Systemanalys ska kunna synliggöra makt och ansvar, inte göra dem till neutrala pilar.
+
+\begin{figure}[htbp]\centering
+\begin{tikzpicture}[>=stealth, every node/.style={font=\small,align=center}]
+\node[draw,rounded corners,minimum width=3.4cm,minimum height=1.1cm] (stock) at (0,0) {Material som väntar\\på återställning};
+\node (in) at (-4.6,0) {Återlämnas\\5 per dag};
+\node (out) at (4.6,0) {Återställs\\4 per dag};
+\draw[->,thick] (in) -- (stock);\draw[->,thick] (stock) -- (out);
+\node[text width=12cm] at (0,-1.65) {Start: 12 uppsättningar. Efter en dag: 13. Efter två dagar: 14.\\Antagande: samma flöden gäller och inget annat tillkommer.};
+\end{tikzpicture}
+\caption[Flöden och väntande mängd]{Flödesmodell med konstruerade värden. Den väntande mängden växer när inflödet överstiger utflödet; inga skolmätningar visas.}\label{fig-floden}\end{figure}
+\section{Uppgift och återkopplingsstöd}
+
+Välj ett växande initiativ. Ange en väntande mängd, dess inflöde, dess utflöde och en fördröjning. Rita en möjlig återkopplingsslinga. Skriv vilket samband som har stöd och vilket du antar. Föreslå två förändringar på olika nivåer, exempelvis mer kapacitet och en ändrad regel för införande.
+
+Ett svagt svar är ”allt hänger ihop”. Ett mer användbart svar visar hur en bestämd förändring kan ge en viss följd, under vilka villkor och med vilken fördröjning. Responsgivaren ska kunna ta bort en pil och beskriva hur analysen då ändras. Varje deltagare förklarar slutligen ett eget val av systemgräns.
+
+När problemet huvudsakligen gäller en teknisk konflikt kan TRIZ ge ett mer riktat lösningsarbete. När det gäller oklara behov kan människocentrerad utveckling behövas. Den dynamiska kartan hjälper dig att avgöra vad som behöver följas när initiativet börjar användas över tid.
+
+\section{Två tidsskalor i ett forskningsproblem}
+
+Ett instrument kan ha ett snabbt temperaturförlopp samtidigt som forskningsgruppen har ett långsamt införandeförlopp. Den första modellen kan behöva värmeöverföring och mätdata. Den andra kan behöva beskriva introduktion, support och hur gamla protokoll ersätts. Att båda har tid som axel gör dem inte till samma modell.
+
+I ett konstruerat fall minskar en ny uppställning mättiden, men kräver längre kontroll före varje serie. Beskriv först mätningens fysik. Rita sedan mängden prov som väntar och de resurser som begränsar kontrollen. Niofältsmodellen kan hjälpa att se nivåerna; en dynamisk modell kan hjälpa att följa deras möjliga samband. Innan ett snabbare instrument görs till huvudlösning behöver det bli tydligt vilken tid som faktiskt begränsar arbetet.\footnote{Källunderlag och vidare läsning: \hyperref[ref-meadows1999]{Donella Meadows (1999)}.}

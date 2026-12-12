@@ -1,0 +1,101 @@
+% !TeX program = xelatex
+% Overleaf: Compiler = XeLaTeX; Main document = main.tex
+\documentclass[11pt,a4paper,oneside,openany]{book}
+\usepackage{fontspec}
+\setmainfont{lmroman10-regular.otf}[BoldFont=lmroman10-bold.otf,ItalicFont=lmroman10-italic.otf,BoldItalicFont=lmroman10-bolditalic.otf]
+\usepackage[main=swedish,english]{babel}
+\usepackage[a4paper,margin=2.6cm]{geometry}
+\usepackage{microtype}
+\usepackage{longtable,array,booktabs,enumitem,tikz,graphicx}
+\usepackage[unicode,hidelinks]{hyperref}
+\usepackage{bookmark}
+\interfootnotelinepenalty=10000
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{0.55em}
+\setlength{\emergencystretch}{3em}
+\setlist{itemsep=0.3em}
+\setcounter{tocdepth}{0}
+\setcounter{topnumber}{2}
+\setcounter{bottomnumber}{1}
+\setcounter{totalnumber}{3}
+\renewcommand{\topfraction}{.9}
+\renewcommand{\textfraction}{.08}
+\renewcommand{\floatpagefraction}{.75}
+\setlength{\textfloatsep}{18pt plus 3pt minus 3pt}
+\addto\captionsswedish{\renewcommand{\listfigurename}{Bildförteckning}}
+\hypersetup{bookmarksdepth=2}
+\pagestyle{plain}
+\hypersetup{pdftitle={Kreativ problemlösning i akademi och skola -- illustrerad version v08},pdfauthor={Mattias Goksör}}
+\title{Kreativ problemlösning\\i akademi och skola\\[0.8em]\large Entreprenörskap, TRIZ och\\ansvarigt värdeskapande\\[1.5em]\normalsize Illustrerad arbetsversion v08}
+\author{Mattias Goksör}
+\date{11 december 2026}
+\begin{document}
+\frontmatter
+\hypersetup{pageanchor=false}
+\begin{titlepage}
+\vspace*{2cm}
+{\Huge\bfseries Kreativ problemlösning\\[0.3em]i akademi och skola\par}
+\vspace{1cm}
+{\Large Entreprenörskap, TRIZ och\\ansvarigt värdeskapande\par}
+\vspace{1.7cm}
+{\large Mattias Goksör\par}
+\vfill
+{\normalsize Illustrerad arbetsversion v08\\11 december 2026\par}
+\end{titlepage}
+\clearpage\hypersetup{pageanchor=true}
+\input{chapters/forord}
+\tableofcontents
+\clearpage\phantomsection\addcontentsline{toc}{chapter}{Bildförteckning}
+\setcounter{tocdepth}{1}
+\listoffigures
+\setcounter{tocdepth}{0}
+\mainmatter
+\part{Entreprenöriella frågor och modeller}
+\input{chapters/kapitel_01}
+\input{chapters/kapitel_02}
+\input{chapters/kapitel_03}
+\input{chapters/kapitel_04}
+\input{chapters/kapitel_05}
+\input{chapters/kapitel_06}
+\part{TRIZ som fördjupning i problemlösning}
+\input{chapters/kapitel_07}
+\input{chapters/kapitel_08}
+\input{chapters/kapitel_09}
+\input{chapters/kapitel_10}
+\input{chapters/kapitel_11}
+\input{chapters/kapitel_12}
+\input{chapters/kapitel_13}
+\part{Från modellval till bärkraftig handling}
+\input{chapters/kapitel_14}
+\input{chapters/kapitel_15}
+\input{chapters/kapitel_16}
+\input{chapters/kapitel_17}
+\input{chapters/kapitel_18}
+\part{Undervisning och akademisk professionspraktik}
+\input{chapters/kapitel_19}
+\input{chapters/kapitel_20}
+\input{chapters/kapitel_21}
+\input{chapters/kapitel_22}
+\input{chapters/kapitel_23}
+\input{chapters/kapitel_24}
+\part{Att läsa och värdera forskningsunderlag}
+\input{chapters/kapitel_25}
+\input{chapters/kapitel_26}
+\input{chapters/kapitel_27}
+\input{chapters/kapitel_28}
+\input{chapters/kapitel_29}
+\input{chapters/kapitel_30}
+\input{chapters/kapitel_31}
+\input{chapters/kapitel_32}
+\part{Självständigt arbete och fortsatt omdöme}
+\input{chapters/kapitel_33}
+\input{chapters/kapitel_34}
+\appendix
+\input{chapters/appendix_A}
+\input{chapters/appendix_B}
+\input{chapters/appendix_C}
+\input{chapters/appendix_D}
+\input{chapters/appendix_E}
+\backmatter
+\input{chapters/referenser}
+\end{document}
